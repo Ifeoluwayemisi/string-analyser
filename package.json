@@ -10,6 +10,7 @@
   },
   "author": "Racheal",
   "license": "ISC",
+  "type": "module",
   "dependencies": {
     "body-parser": "^2.2.0",
     "crypto": "^1.0.1",
